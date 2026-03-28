@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Environment / Secrets (NEVER commit)
+.env
+.env.local
+.env.*.local
+serviceAccountKey.json
+firebase-adminsdk*.json
+*.pem
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
